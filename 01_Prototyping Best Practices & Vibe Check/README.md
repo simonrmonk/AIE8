@@ -38,14 +38,22 @@ Please evaluate your system on the following questions:
 
 1. Explain the concept of object-oriented programming in simple terms to a complete beginner. 
     - Aspect Tested:
+        * Accuracy: seems accurate
+        * Appropriate for audience: good examples and clear explanation. Could argue the 4 principles at the end are a bit much for a beginer but they also provide a glimpse into what they would be studying next
+        * Structure: starts with familiar concepts, and builds gradually
 2. Read the following paragraph and provide a concise summary of the key points…
     - Aspect Tested:
+        * Conciseness: Could argue it's still a bit long for a summary. Took a 4 sentence paragraph and made it 3.
 3. Write a short, imaginative story (100–150 words) about a robot finding friendship in an unexpected place.
-    - Aspect Tested:
+    - Aspect Tested: compellingness: it was compelling to me despite how short of a story it is
 4. If a store sells apples in packs of 4 and oranges in packs of 3, how many packs of each do I need to buy to get exactly 12 apples and 9 oranges?
     - Aspect Tested:
+        acurracy: it's correct in it's answer
+        reasoning accuracy: it's reasoning is valid
+
 5. Rewrite the following paragraph in a professional, formal tone…
     - Aspect Tested:
+        Professionalism: feels profressional. I would feel comfortable sending this message to someone if I had these same feelings.
 
 This "vibe check" now serves as a baseline, of sorts, to help understand what holes your application has.
 
@@ -59,6 +67,8 @@ This "vibe check" now serves as a baseline, of sorts, to help understand what ho
 
 What are some limitations of vibe checking as an evaluation tool?
 ##### ✅ Answer:
+* Scalability: it's not scalable when a human is doing it
+* It's very subjective (different humans will vibe check it differently)
 
 ### 🚧 Advanced Build (OPTIONAL):
 
